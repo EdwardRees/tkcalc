@@ -8,6 +8,26 @@ A simple calculator written in Python with Tkinter. No third-party dependencies.
 - Exact decimal arithmetic (`0.1 + 0.2 = 0.3`)
 - Keyboard support: digits, `+ - * /`, `.`, `%`, `Enter`/`=`, `Backspace`, `Esc`
 
+## Work on it in your browser (GitHub Codespaces)
+
+You don't need to install anything. You can edit and run the app entirely on GitHub.
+
+1. **Make your own copy.** At the top of this page, click **Fork** → **Create fork**.
+2. **Turn on the automatic tests.** In your fork, open the **Actions** tab and click **I understand my workflows, go ahead and enable them**. Forks start with this switched off.
+3. **Start a codespace.** In your fork, click **Code** → **Codespaces** → **Create codespace on main**. An editor opens in your browser. The first start takes 2–3 minutes while it sets things up.
+4. **Open the desktop.** The app window shows up on a virtual desktop in a second browser tab. In the editor, open the **Ports** tab at the bottom and click the globe icon next to port **6080** (labelled *Desktop*). Click **Connect** and type the password `vscode`.
+5. **Run the app.** Back in the editor, open the terminal (**☰ menu → Terminal → New Terminal**) and run:
+
+   ```sh
+   python -m tkcalc
+   ```
+
+   The calculator appears in the desktop tab. To stop it, close the window or press `Ctrl+C` in the terminal. Run the command again after each change to see the new version.
+6. **Check your logic.** Run `pytest` in the terminal.
+7. **Save your work to GitHub.** Open the **Source Control** panel (the branch icon on the left), type a message, click **Commit**, then **Sync Changes**. Work that you don't commit and push stays only in the codespace.
+
+Free accounts get about 60 hours a month of Codespaces time on the default 2-core machine. The [GitHub Student Developer Pack](https://education.github.com/pack) gives you more. A codespace stops on its own after 30 idle minutes. When you're done, you can stop it yourself at [github.com/codespaces](https://github.com/codespaces). To pick up where you left off, reopen the same codespace from **Code → Codespaces** instead of creating a new one.
+
 ## Download (no Python needed)
 
 Grab the build for your system from the [Releases page](../../releases/latest):
@@ -25,7 +45,7 @@ The apps are not code-signed, so the OS may warn on first launch:
 
 ## Run from source (requires Python)
 
-Python 3.9+ with Tkinter. Tkinter ships with the python.org installers; on other systems:
+Python 3.10+ with Tkinter. Tkinter ships with the python.org installers; on other systems:
 
 - macOS (Homebrew): `brew install python-tk`
 - Debian/Ubuntu: `sudo apt install python3-tk`

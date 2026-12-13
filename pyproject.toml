@@ -7,7 +7,7 @@ name = "tkcalc"
 dynamic = ["version"]
 description = "A simple calculator built with Python and Tkinter"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = ["calculator", "tkinter", "gui"]
 classifiers = [
